@@ -1,10 +1,4 @@
 from PIL import Image
 
-imagem = Image.open("image.jpg")
-# imagem.show()
-
-imagem.format
-imagem.mode
-imagem.size
-imagem.width
-imagem.resize(size=(200,500))
+imagem = Image.open("minhafoto2.png")
+imagem.rotate(-90)
