@@ -1,0 +1,7 @@
+from PIL import Image, ImageFilter, ImageEnhance, ImageOps
+
+
+img = Image.open("minhafoto2.png")
+sepia = ImageOps.colorize(ImageOps.grayscale(img), "#704214", "#C0A080")
+sepia.show()
+
